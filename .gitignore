@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pdf
+venv/
+.agents/
+CVS/
+.DS_Store
+*.log
+venv/*
+test_pdf.py
